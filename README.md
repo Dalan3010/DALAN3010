@@ -74,20 +74,20 @@
   <table>
     <tr>
       <td width="50%" align="center">
-        <a href="https://github.com/Dalan3010/GestIdea">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dalan3010&repo=GestIdea&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="GestIdea" />
+        <a href="https://github.com/Dalan3010/BID">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dalan3010&repo=BID&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="BID" />
         </a>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/Dalan3010/TallerAPI">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dalan3010&repo=TallerAPI&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="TallerAPI" />
+        <a href="https://github.com/Dalan3010/Xpotencial">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dalan3010&repo=Xpotencial&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="Xpotencial" />
         </a>
       </td>
     </tr>
     <tr>
       <td width="50%" align="center">
-        <a href="https://github.com/Dalan3010/BID">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dalan3010&repo=BID&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="BID" />
+        <a href="https://github.com/Dalan3010/Cv-web">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dalan3010&repo=Cv-web&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="Cv-Web" />
         </a>
       </td>
       <td width="50%" align="center">
